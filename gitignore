@@ -1,0 +1,30 @@
+# Compiled binaries
+*.o
+*.out
+sfml-app
+buzz-bomber
+buzz-bomber.exe
+*.exe
+
+# macOS junk
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Windows junk
+Thumbs.db
+Desktop.ini
+
+# IDE files
+.vscode/
+.idea/
+*.user
+*.suo
+
+# Build directories
+build/
+bin/
+
+# Temp files
+*.tmp
+*.log
